@@ -1,0 +1,1 @@
+Esta é a Wiki do projeto de Defesas de TCC, realizado pelos Estudantes Matheus Cerqueira, Rodrigo Cerqueira e Vitor Alves, como atividade processual avaliativa da disciplina de Engenharia de Software II da Universidade Federal da Bahia, no semestre de 2022.1.
